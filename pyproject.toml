@@ -1,0 +1,26 @@
+[project]
+name = "nova-institute-marketing-agent"
+version = "0.2.0"
+description = "Local-first campaign analytics and CRM lead classification for Nova Institute"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+  "pandas>=2.2,<3",
+  "numpy>=2.0,<3",
+  "pydantic>=2.8,<3",
+  "streamlit>=1.50,<2",
+  "plotly>=5.24,<7",
+  "openpyxl>=3.1,<4",
+  "pypdf>=5.0,<7",
+  "python-dotenv>=1.0,<2",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.3,<9"]
+sheets = ["gspread>=6.1,<7", "google-auth>=2.30,<3"]
+groq = ["groq>=0.11"]
+openai = ["openai>=1.50,<3"]
+gemini = ["google-generativeai>=0.8,<1"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
